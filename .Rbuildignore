@@ -38,3 +38,4 @@
 ^shinyApp$
 ^state$
 
+^cran-comments\.md$
