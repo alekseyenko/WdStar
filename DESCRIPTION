@@ -1,7 +1,7 @@
 Package: WdStar
 Type: Package
 Title: Distance-Based Multivariate Welch ANOVA
-Version: 2.5.4
+Version: 2.5.5
 Description: Implements distance-based Welch multivariate analysis of variance (ANOVA) for comparing groups with unequal dispersion, as described by Hamidi et al. (2019) <doi:10.1186/s40168-019-0659-9>, and the two-group distance-based Welch t-test of Alekseyenko (2016) <doi:10.1093/bioinformatics/btw524>. The methods address potential confounding of location and dispersion effects in multivariate analyses, and support stratified permutation tests and covariate adjustment of a principal-coordinate representation to remove confounding or technical variables. The methods have general applicability in microbiome and other omics data analyses.
 License: GPL (>=3) 
 URL: https://github.com/alekseyenko/WdStar

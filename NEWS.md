@@ -1,7 +1,14 @@
-# WdStar 2.5.4
+# WdStar 2.5.5
+
+* Revised package metadata in response to CRAN new package submission on
+  10 Nov 2026, reviewer feedback received on 9 Dec 2026.
 
 * Revised the package title and description to clarify the statistical methods,
   supported analyses, and methodological references.
+
+* Corrected historical release date formatting in NEWS.md.
+
+# WdStar 2.5.4
 
 * Replaced the Author and Maintainer fields with Authors@R, standardized author
   names, explicitly assigned contributor roles, and added ORCID identifiers
@@ -11,10 +18,6 @@
   and Ubuntu, covering R release, development, and previous release versions.
 
 * Updated installation instructions and release references in the README.
-
-* Revised package metadata in response to CRAN new package submission on
-  10 Nov 2026, reviewer feedback received on 9 Dec 2026.
-
 
 # WdStar 2.5.3
 
