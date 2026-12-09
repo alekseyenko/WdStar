@@ -22,7 +22,7 @@ ANOVA designed to address challenges of existing methods including PERMANOVA.
 ## Peer-Reviewed Publications on the $W_d^*$-test Family  
 **Preprint: Covariate-adjusted multivariate analysis for omics data**  
 - Hamidi B, Fanning L, Wallace K, & Alekseyenko AV. *DOI forthcoming*
-- [Code repository](https://github.com/alekseyenko/WdStar/tree/master/publications/))
+- [Code repository](https://github.com/alekseyenko/WdStar/tree/master/publications/)
 
 
 **$W_d^*$-test: robust distance-based multivariate analysis of variance**  

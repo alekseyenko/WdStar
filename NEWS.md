@@ -1,3 +1,21 @@
+# WdStar 2.5.4
+
+* Revised the package title and description to clarify the statistical methods,
+  supported analyses, and methodological references.
+
+* Replaced the Author and Maintainer fields with Authors@R, standardized author
+  names, explicitly assigned contributor roles, and added ORCID identifiers
+  where available.
+
+* Introduced automated R CMD check via GitHub Actions across macOS, Windows,
+  and Ubuntu, covering R release, development, and previous release versions.
+
+* Updated installation instructions and release references in the README.
+
+* Revised package metadata in response to CRAN new package submission on
+  10 Nov 2026, reviewer feedback received on 9 Dec 2026.
+
+
 # WdStar 2.5.3
 
 * Standardized goodness-of-fit and distance-diagnostic tables on `component`
@@ -24,19 +42,25 @@
 # WdStar 2.5.2
 
 * Print omega-squared on one line for consistency.
+
 * Distinguish stratified and adjusted tests in the method heading.
+
 * Fixed a bug that caused issues with singleton strata. Now we validate 
   permutation counts and strata; and we preserve singleton numeric strata
   when generating restricted permutations.
+
 * Reject missing or mismatched adjustment metadata explicitly and support
   single-term adjustment formulas without an intercept.
-* Refresh examples for clarity, 
+
+* Refresh examples for clarity
+
 * Updated the automated checks to include checks for new changes, including 
   outputs of omega-squared, sample estimates, and pseudo-R^2.
-* Updated package-build and git ignore file exclusions in preparation for 
-  CRAN submission. 
 
-# WdStar 2.5.1 2026-09-09
+* Updated package-build and git ignore file exclusions in preparation for 
+  CRAN submission.
+
+# WdStar 2.5.1 (2026-09-09)
 
 * `WdS.test()` and `a.dist()` accept whole phyloseq objects through `data`,
   extracting sample metadata and aligning it to distance-matrix sample IDs.
@@ -91,7 +115,7 @@
 * Corrected the documented return value of `dist.group.sigma2()` from a
   diagonal matrix to the named numeric vector returned by the function.
 
-# WdStar 2.5.0 2026-08-26
+# WdStar 2.5.0 (2026-08-26)
 
 * Added `dist.goodness.of.fit()` to compute a distance-based pseudo-coefficient
   of determination, \(R^2_{pseudo} = 1 - \sigma^2_{residual} /
@@ -146,7 +170,7 @@
 
 * Added GitHub issue templates for bug reports and feature requests.
 
-# WdStar 2.3.0 2025-09-21
+# WdStar 2.3.0 (2025-09-21)
 
 * Added package versioning.
 
